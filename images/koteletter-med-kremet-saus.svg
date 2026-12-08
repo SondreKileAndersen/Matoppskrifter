@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="516" viewBox="0 0 480 516" role="img" aria-labelledby="title">
+<title id="title">Illustrasjon av svinekotelett med kremet saus og poteter</title>
+<defs>
+<linearGradient id="table" x2="1" y2="1"><stop stop-color="#d9d9bd"/><stop offset="1" stop-color="#9eae95"/></linearGradient>
+<radialGradient id="plate"><stop stop-color="#fffdf5"/><stop offset=".79" stop-color="#f5f1e4"/><stop offset=".83" stop-color="#d9dfd3"/><stop offset=".9" stop-color="#f8f6eb"/><stop offset="1" stop-color="#e2e5d9"/></radialGradient>
+<linearGradient id="meat" x2=".8" y2="1"><stop stop-color="#d29b5c"/><stop offset=".48" stop-color="#b8783c"/><stop offset="1" stop-color="#83502d"/></linearGradient>
+<linearGradient id="sauce" x2="1" y2="1"><stop stop-color="#e5d1a5"/><stop offset="1" stop-color="#b49365"/></linearGradient>
+<radialGradient id="potato" cx=".3" cy=".2"><stop stop-color="#fff1b5"/><stop offset="1" stop-color="#d6b86b"/></radialGradient>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="3" dy="10" stdDeviation="12" flood-color="#303b2e" flood-opacity=".22"/></filter>
+<g id="mushroom"><path d="M-18 1Q-19-21 0-23Q20-23 20 0L7 4L6 17Q0 21-7 17L-7 4Z" fill="#ddc8a4" stroke="#977856" stroke-width="2"/><path d="M-14 0Q0-9 15 0" fill="none" stroke="#8b6e50" stroke-width="2"/></g>
+</defs>
+<path fill="url(#table)" d="M0 0h480v516H0z"/>
+<path d="M-20 405L270 516H0Z" fill="#698b75" opacity=".45"/>
+<path d="M0 428L217 516M0 452L155 516M0 477L94 516" stroke="#e0e8d7" stroke-width="2" opacity=".5"/>
+<circle cx="240" cy="258" r="208" fill="url(#plate)" filter="url(#shadow)"/>
+<circle cx="240" cy="258" r="170" fill="none" stroke="#b9c9b8" stroke-width="1.5"/>
+<path d="M81 254Q55 199 117 151Q164 116 227 159Q288 122 333 183Q390 242 358 312Q342 374 275 397Q219 419 149 382Q83 345 81 254Z" fill="url(#sauce)" opacity=".94"/>
+<g stroke="#a98449" stroke-width="2" fill="url(#potato)">
+<ellipse cx="313" cy="151" rx="44" ry="33" transform="rotate(-20 313 151)"/><ellipse cx="355" cy="205" rx="40" ry="34" transform="rotate(23 355 205)"/><ellipse cx="329" cy="260" rx="42" ry="32" transform="rotate(-30 329 260)"/></g>
+<g transform="rotate(-15 192 261)">
+<path d="M105 177Q152 139 221 158Q267 167 278 209Q300 255 272 294Q261 325 225 339L194 370Q173 383 160 368Q148 355 163 338Q109 323 90 281Q68 221 105 177Z" fill="url(#meat)" stroke="#70472d" stroke-width="4"/>
+<path d="M103 192Q147 157 205 168Q247 173 265 210" fill="none" stroke="#efc17f" stroke-width="8" stroke-linecap="round"/>
+<path d="M226 327Q207 341 188 365Q174 378 164 365Q158 359 173 343" fill="#f4dfb7" stroke="#b79468" stroke-width="3"/>
+<path d="M112 202l112 66M102 230l112 65M110 263l80 48" stroke="#704023" stroke-width="7" opacity=".7" stroke-linecap="round"/>
+<path d="M116 200l108 64M103 228l113 64M110 261l81 47" stroke="#986237" stroke-width="2" stroke-linecap="round"/>
+</g>
+<g fill="none" stroke="#a66a33" stroke-width="6" stroke-linecap="round" opacity=".9"><path d="M118 145q-31 13-12 43t38 0"/><path d="M256 347q45-30 71-2t-23 44"/><path d="M262 282q25 35 55 18"/><path d="M151 377q-28-3-33-29"/></g>
+<use href="#mushroom" transform="translate(289 331) rotate(29)"/><use href="#mushroom" transform="translate(124 338) rotate(-38)"/><use href="#mushroom" transform="translate(272 146) rotate(22) scale(.8)"/>
+<g fill="#503f30" opacity=".65"><circle cx="141" cy="215" r="2.3"/><circle cx="207" cy="250" r="2"/><circle cx="190" cy="207" r="2.2"/><circle cx="252" cy="294" r="2"/><circle cx="313" cy="299" r="2"/><circle cx="302" cy="174" r="1.5"/><circle cx="343" cy="216" r="1.5"/><circle cx="318" cy="351" r="2"/></g>
+</svg>
