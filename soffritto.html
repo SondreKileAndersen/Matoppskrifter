@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1b563d">
+  <meta name="description" content="Hjemmelaget italiensk soffritto av løk, gulrot og stangselleri. Langsomt stekt i olivenolje, med timian, salt og hvitløk. Lag seks porsjoner til fryseren.">
+  <title>Italiensk soffritto – grønnsaksbase til fryseren | Matoppskrifter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body{background:#fafbf8}
+    .soffritto-hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(280px,.9fr);gap:58px;align-items:center;padding:44px 0 65px}
+    .soffritto-hero h1{font:600 clamp(43px,5.6vw,68px)/1.1 "Fraunces",Georgia,serif;letter-spacing:-.05em;color:#173f2f;margin:14px 0 22px}
+    .soffritto-hero p{max-width:610px;font-size:16px;line-height:1.8;color:#52695a}
+    .soffritto-image{width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:18px;background:#e3eadb;box-shadow:0 16px 36px #183e2e17}
+    .soffritto-facts{display:flex;gap:11px;flex-wrap:wrap;margin:25px 0}
+    .soffritto-facts span{background:#eaf0e5;color:#214b35;font-size:12px;font-weight:700;padding:10px 15px;border-radius:25px}
+    .soffritto-layout{display:grid;grid-template-columns:minmax(280px,365px) minmax(0,1fr);gap:64px;align-items:start;padding:0 0 92px}
+    .soffritto-ingredients{background:white;border:1px solid #e1e9df;border-radius:16px;padding:30px;box-shadow:0 10px 32px #183e2e0c}
+    .soffritto-ingredients h2,.soffritto-method h2{font:600 32px/1.2 "Fraunces",Georgia,serif;letter-spacing:-.035em;color:#173f2f;margin:8px 0 22px}
+    .soffritto-ingredients h3{font-size:14px;color:#286849;margin:23px 0 12px}
+    .soffritto-ingredients label{display:flex;align-items:start;gap:10px;font-size:14px;line-height:1.65;margin:12px 0;cursor:pointer}
+    .soffritto-ingredients input{margin-top:6px;accent-color:#1b563d;flex-shrink:0}
+    .soffritto-ingredients label:has(input:checked) span{text-decoration:line-through;color:#98a59b}
+    .soffritto-method .intro-note{font-size:14px;color:#64776a;line-height:1.8;margin:0 0 20px}
+    .soffritto-method .step{grid-template-columns:48px 1fr;gap:15px;padding:22px 0}
+    .soffritto-method .step__number{font-size:29px}
+    .soffritto-method .step h3{font-size:20px}
+    .soffritto-method .step p{font-size:14px}
+    .soffritto-tip{background:#eaf1e6;border-radius:14px;padding:24px;margin:27px 0 0;color:#345641}
+    .soffritto-tip h3{font:600 22px/1.3 "Fraunces",Georgia,serif;margin:0 0 10px;color:#173f2f}
+    .soffritto-tip p{font-size:14px;line-height:1.75;margin:0 0 10px}
+    .soffritto-tip p:last-child{margin:0}
+    .soffritto-links{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+    .soffritto-links a{text-decoration:none}
+    .soffritto-footer{border-top:1px solid #e1e9df;padding:28px 0;color:#637569;font-size:13px;background:#fff}
+    .soffritto-footer a{text-decoration:underline}
+    @media(max-width:850px){.soffritto-hero{gap:27px}.soffritto-layout{gap:28px;grid-template-columns:minmax(250px,.85fr) 1.15fr}}
+    @media(max-width:690px){.soffritto-hero,.soffritto-layout{grid-template-columns:1fr}.soffritto-hero{padding:32px 0 45px}.soffritto-image{max-height:390px}.soffritto-layout{gap:35px;padding-bottom:60px}.soffritto-ingredients{padding:24px}.soffritto-hero p{font-size:14px}}
+    @media print{.site-header,.soffritto-image,.soffritto-links,.soffritto-footer,.print-action{display:none!important}.soffritto-hero,.soffritto-layout{display:block;padding:0 0 18px}.soffritto-ingredients{box-shadow:none;border:0;padding:0}.soffritto-method .step{break-inside:avoid}.soffritto-tip{break-inside:avoid}body{background:white}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#ingredienser">Hopp til oppskriften</a>
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand__name">Matoppskrifter</span></a><a class="btn btn--outline" href="index.html">Alle oppskrifter</a></div></header>
+  <main class="container">
+    <section class="soffritto-hero" aria-labelledby="recipe-title">
+      <div>
+        <p class="section-kicker">ITALIENSK GRØNNSAKSBASE</p>
+        <h1 id="recipe-title">Hjemmelaget soffritto</h1>
+        <p>En langsomt stekt base av løk, gulrot og stangselleri i olivenolje. Her lager vi en stor porsjon med tørket timian og salt, og rører inn finhakket hvitløk til slutt. Perfekt å fryse i små porsjoner til lasagne og kjøttsaus.</p>
+        <div class="soffritto-facts"><span>Ca. 1 kg rå grønnsaker</span><span>Ca. 25–45 min steking</span><span>Ca. 6 fryseporsjoner</span></div>
+        <div class="soffritto-links"><a class="btn btn--dark" href="#ingredienser">Se oppskriften</a><button class="btn btn--outline print-action" type="button" onclick="window.print()">Skriv ut</button></div>
+      </div>
+      <img class="soffritto-image" src="images/soffritto.svg" width="800" height="860" alt="Illustrasjon av løk, gulrot og stangselleri som surrer i en panne">
+    </section>
+    <div class="soffritto-layout">
+      <aside class="soffritto-ingredients" id="ingredienser">
+        <p class="section-kicker">DETTE TRENGER DU</p>
+        <h2>Ingredienser</h2>
+        <h3>Grønnsaker</h3>
+        <label><input type="checkbox"><span><strong>4 løk</strong> – ca. 500 g, finhakket</span></label>
+        <label><input type="checkbox"><span><strong>3 store gulrøtter</strong> – finhakket</span></label>
+        <label><input type="checkbox"><span><strong>1 bunt stangselleri</strong> – finhakket</span></label>
+        <p style="font-size:12px;line-height:1.75;color:#637569">Gulrot og stangselleri veide til sammen ca. 500 g i denne porsjonen. Du kan fint bruke mer av begge om du ønsker.</p>
+        <h3>Olje og smak</h3>
+        <label><input type="checkbox"><span>Olivenolje – nok til at grønnsakene kan surre godt (for eksempel 4–6 ss totalt, juster etter behov)</span></label>
+        <label><input type="checkbox"><span>Salt – litt i starten, justeres ved senere bruk</span></label>
+        <label><input type="checkbox"><span><strong>1 ts tørket timian</strong> (hel urt)</span></label>
+        <label><input type="checkbox"><span><strong>4 fedd hvitløk</strong> – finhakket, røres inn helt til slutt uten å stekes</span></label>
+        <div class="soffritto-tip"><h3>Forholdet mellom grønnsakene</h3><p>Utgangspunktet er omtrent <strong>500 g løk + 500 g gulrot og stangselleri til sammen</strong>. Det tilsvarer omtrent 2:1:1 dersom gulrot og selleri veier omtrent like mye hver.</p><p>Det er ikke en streng regel: Mer gulrot eller selleri fungerer også fint.</p></div>
+      </aside>
+      <article class="soffritto-method" id="fremgangsmate">
+        <p class="section-kicker">SLIK GJØR DU</p>
+        <h2>Fremgangsmåte</h2>
+        <p class="intro-note">Bruk gjerne to panner eller gryter hvis alt ikke får god plass i én. En bred stålstekepanne eller en støpejernspanne fungerer godt. Bruk moderat varme og ikke ha lokk på.</p>
+        <section class="step"><span class="step__number">01</span><div><h3>Finhakk grønnsakene</h3><p>Finhakk fire løk, tre store gulrøtter og en hel bunt stangselleri i relativt små, jevne biter. Her var det omtrent 500 g løk og 500 g gulrot og selleri samlet.</p></div></section>
+        <section class="step"><span class="step__number">02</span><div><h3>Fordel i to panner</h3><p>Ha olivenolje i to panner eller gryter og fordel grønnsakene mellom dem. Sett varmen på middels lav, omtrent nivå 5 på komfyren som ble brukt. Juster etter hvordan din komfyr oppfører seg.</p></div></section>
+        <section class="step"><span class="step__number">03</span><div><h3>Salt tidlig og tilsett timian</h3><p>Salt grønnsakene fra starten. Saltet hjelper dem med å slippe væske. Fordel totalt 1 ts tørket timian mellom pannene, gjerne lett knust mellom fingrene. Rør regelmessig.</p></div></section>
+        <section class="step"><span class="step__number">04</span><div><h3>La væsken fordampe langsomt</h3><p>La grønnsakene surre uten lokk, vanligvis rundt 25–45 minutter, avhengig av varmen og hvor fulle pannene er. Først slipper grønnsakene vann og blir myke. Etter hvert fordamper mesteparten av den frie væsken, og smaken blir mer konsentrert. Senk varmen hvis noe begynner å svi seg.</p></div></section>
+        <section class="step"><span class="step__number">05</span><div><h3>Se etter tegn på at soffrittoen er ferdig</h3><p>Grønnsakene skal ha sunket sammen, være svært myke og smake søtlig. Løken er blank og gjennomsiktig. Skyv grønnsakene til side: Det skal ikke ligge en dam med vannaktig væske i bunnen, og du hører gjerne mer forsiktig fresing i oljen enn bobling fra vann. De skal fortsatt være saftige og glinsende – ikke uttørkede eller svidde.</p></div></section>
+        <section class="step"><span class="step__number">06</span><div><h3>Rør inn hvitløken helt til slutt</h3><p>Finhakk de fire hvitløksfeddene og rør dem inn etter at du har tatt pannene av varmen. Hvitløken stekes ikke sammen med soffrittoen i denne versjonen; den blir tilberedt når basen senere brukes i varm kjøttsaus eller lasagne.</p></div></section>
+        <section class="step step--last"><span class="step__number">07</span><div><h3>Avkjøl, vei og frys ned</h3><p>Fordel soffrittoen i grunne beholdere og avkjøl den raskt. Vei den ferdigstekte mengden og del på omtrent seks like porsjoner. Da tilsvarer hver fryseporsjon ca. 167 g rå grønnsaker før steking, passende til en lasagne med rundt 400 g kjøttdeig. Merk og frys porsjonene. Varm dem godt opp og la hvitløken bli gjennomkokt når de brukes senere.</p></div></section>
+        <div class="soffritto-tip"><h3>Bruk i lasagne</h3><p>Én av seks porsjoner kan brukes som ferdig grønnsaksbase til kjøttsaus med 400 g kjøttdeig. Ønsker du mer grønnsaker i hver lasagne, kan du heller dele hele batchen i fem porsjoner.</p><p>Fryseporsjonene skal veies etter steking: Ikke bruk 167 g som ferdig vekt, siden grønnsakene har mistet vann.</p></div>
+        <div class="soffritto-links"><a class="btn btn--dark" href="lasagne.html">Se lasagneoppskriften</a><a class="btn btn--outline" href="index.html">Tilbake til alle oppskrifter</a></div>
+      </article>
+    </div>
+  </main>
+  <footer class="soffritto-footer"><div class="container">Matoppskrifter – laget med matglede. <a href="index.html">Alle oppskrifter</a></div></footer>
+</body>
+</html>
